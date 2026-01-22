@@ -1,9 +1,8 @@
-# Luodaan konfiguraatiotiedosto
-
+## Luodaan konfiguraatiotiedosto
 ```
 sudo nano /etc/nginx/sites-available/ajopaivakirja
-
 ```
+
 ## Konfiguraatiotiedoston sisältö
 
 ```
@@ -32,5 +31,4 @@ server {
 sudo ln -s /etc/nginx/sites-available/example.fi /etc/nginx/sites-enabled/
 sudo nginx -t
 sudo systemctl reload nginx
-
 ```
