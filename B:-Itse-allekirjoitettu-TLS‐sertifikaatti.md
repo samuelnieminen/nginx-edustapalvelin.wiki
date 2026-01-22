@@ -20,6 +20,5 @@ sudo openssl req -x509 -nodes -days 365 \
   -keyout nginx-selfsigned.key \
   -out nginx-selfsigned.crt
 ```
-## Tärkein kenttä 
+Voit vastata oletusasetuksin aukeneviin kysymyksiin
 
-=Common Name (CN) = palvelimen domain tai IP
