@@ -1,3 +1,9 @@
+## Asenna open ssl
+
+```
+sudo apt install openssl
+```
+
 ## Luo hakemisto
 
 ```
