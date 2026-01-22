@@ -24,11 +24,3 @@ server {
     }
 }
 ```
-
-## Asetusten käyttöönotto
-
-```
-sudo ln -s /etc/nginx/sites-available/example.fi /etc/nginx/sites-enabled/
-sudo nginx -t
-sudo systemctl reload nginx
-```
