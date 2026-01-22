@@ -21,6 +21,7 @@ server {
         proxy_set_header X-Forwarded-Proto $scheme;
     }
 }
+```
 
 ## Asetusten käyttöönotto
 
