@@ -11,6 +11,9 @@ server {
     listen 443;
     server_name ajopaivakirja;
 
+    ssl_certificate /etc/ssl/localcerts/nginx.pem;
+    ssl_certificate_key /etc/ssl/localcerts/nginx.key;
+
     location / {
         proxy_pass http://127.0.0.1:8080;
         proxy_http_version 1.1;
